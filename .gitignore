@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.streamlit/secrets.toml
+data/
+artifacts/
+reports/
+*.zip
+*.tgz
+.DS_Store

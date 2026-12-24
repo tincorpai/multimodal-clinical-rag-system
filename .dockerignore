@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+.streamlit/secrets.toml
+data
+artifacts
+reports
+__pycache__
+*.zip
