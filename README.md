@@ -140,8 +140,4 @@ Streamlit Community Cloud can deploy GitHub apps, but the pretrained encoder and
 
 To implement true patient-level clinical decision support, obtain authorized MIMIC-IV/MIMIC-CXR access and a compliant environment. Link only matched patient/study identifiers, specify prediction index time, exclude post-index outcomes, split by subject and time, and define validated outcomes. Add structured EHR variables and calibrated models, external validation, fairness, clinical risk review, reliability monitoring, and human oversight. Check current PhysioNet access and LLM-use terms before using any cloud services. Never put MIMIC data or derived vectors into this public repository.
 
-## Resume bullet (use after implementation/verification)
 
-Designed a research-focused multimodal RAG system integrating radiological images, biomedical captions, structured UMLS concepts and article provenance using BiomedCLIP, Qdrant, SQLite, hybrid retrieval and LangGraph orchestration; developed grouped retrieval evaluation, calibrated image-embedding classification, citation checks, and a Dockerized Streamlit interface.
-
-Replace this with actual measured metrics only after a successful experiment. Avoid claiming clinical validation, patient risk prediction or a live deployment that has not occurred.
