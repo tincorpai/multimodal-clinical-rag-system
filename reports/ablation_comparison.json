@@ -1,0 +1,9 @@
+{
+  "mean_paired_ndcg_difference": 0.14361831948474066,
+  "cluster_bootstrap_95_ci": [
+    0.10830068054097813,
+    0.17849633410723226
+  ],
+  "evaluated_queries": 119,
+  "relevance": "shared manual CUI (proxy)"
+}
