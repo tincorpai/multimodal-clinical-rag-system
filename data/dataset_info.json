@@ -1,0 +1,16 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.10821435",
+  "source_partition": "valid",
+  "seed": 42,
+  "n": 600,
+  "custom_split": "article-grouped 60/20/20",
+  "target": "C0040405",
+  "target_name": "X-Ray Computed Tomography",
+  "checksums": {
+    "valid_images.zip": "b3f8f2f21b7ede52941955c41fe4ab76",
+    "valid_captions.csv": "509f612ccd1b27db38692e02f6f8ba17",
+    "valid_concepts_manual.csv": "5123f0e643270dc1a861c8be19fba415",
+    "license_information.csv": "65f21bc4620778259b530a2c033cd4e7",
+    "cui_mapping.csv": "b12e7e3627b599b18c68dd3091294ef6"
+  }
+}
